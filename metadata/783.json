@@ -1,0 +1,24 @@
+{
+  "attributes": [
+    {
+      "trait_type": "Frequency",
+      "value": "Dune"
+    },
+    {
+      "trait_type": "Line Amount",
+      "value": "100"
+    },
+    {
+      "trait_type": "Color Palette",
+      "value": "Black and White"
+    },
+    {
+      "trait_type": "Steps",
+      "value": "6"
+    },
+    {
+      "trait_type": "Seed",
+      "value": "102"
+    }
+  ]
+}

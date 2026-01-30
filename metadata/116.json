@@ -1,0 +1,24 @@
+{
+  "attributes": [
+    {
+      "trait_type": "Frequency",
+      "value": "Displaced Turbulence"
+    },
+    {
+      "trait_type": "Line Amount",
+      "value": "100"
+    },
+    {
+      "trait_type": "Color Palette",
+      "value": "Black and White"
+    },
+    {
+      "trait_type": "Steps",
+      "value": "5.9"
+    },
+    {
+      "trait_type": "Seed",
+      "value": "31"
+    }
+  ]
+}

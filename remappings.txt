@@ -1,0 +1,7 @@
+@limitbreak/creator-token-standards/=node_modules/@limitbreak/creator-token-standards/
+@limitbreak/permit-c/=node_modules/@limitbreak/permit-c/
+@openzeppelin/=node_modules/@openzeppelin/
+forge-std/=node_modules/forge-std/src/
+murky/=node_modules/murky/src
+erc721a/=node_modules/erc721a/
+solady/=node_modules/solady/

@@ -1,0 +1,19 @@
+{
+  "name": "silhouettes-onchain",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@limitbreak/creator-token-standards": "^5.0.0",
+    "@limitbreak/permit-c": "^1.0.0",
+    "erc721a": "4.2.3",
+    "forge-std": "foundry-rs/forge-std",
+    "murky": "dmfxyz/murky",
+     "@openzeppelin/contracts": "4.8.3",
+    "solady": "Vectorized/solady"
+  }
+}

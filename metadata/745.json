@@ -1,0 +1,24 @@
+{
+  "attributes": [
+    {
+      "trait_type": "Frequency",
+      "value": "Breeze"
+    },
+    {
+      "trait_type": "Line Amount",
+      "value": "45"
+    },
+    {
+      "trait_type": "Color Palette",
+      "value": "Black and White"
+    },
+    {
+      "trait_type": "Steps",
+      "value": "16"
+    },
+    {
+      "trait_type": "Seed",
+      "value": "1323"
+    }
+  ]
+}

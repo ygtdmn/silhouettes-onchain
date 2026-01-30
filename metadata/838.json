@@ -1,0 +1,24 @@
+{
+  "attributes": [
+    {
+      "trait_type": "Frequency",
+      "value": "Storm"
+    },
+    {
+      "trait_type": "Line Amount",
+      "value": "200"
+    },
+    {
+      "trait_type": "Color Palette",
+      "value": "Black and White"
+    },
+    {
+      "trait_type": "Steps",
+      "value": "2.9"
+    },
+    {
+      "trait_type": "Seed",
+      "value": "73"
+    }
+  ]
+}
